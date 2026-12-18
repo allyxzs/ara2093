@@ -1,0 +1,20 @@
+{
+  "robots": [
+    {
+      "name": "Bolt-9",
+      "speed": 92,
+      "agility": 85,
+      "durability": 70,
+      "battery": 64,
+      "safety": 88
+    },
+    {
+      "name": "Tortoise Titan",
+      "speed": 45,
+      "agility": 50,
+      "durability": 98,
+      "battery": 90,
+      "safety": 95
+    }
+  ]
+}
